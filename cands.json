@@ -1,0 +1,1 @@
+[{"id": "S5-adk", "proj": "148460639759", "pool": "adk-samples-github-pool", "prov": "adk-samples-github-provider", "sas": ["wif-service-account@adk-samples-repo-gcp-support.iam.gserviceaccount.com"], "idt_sas": ["wif-service-account@adk-samples-repo-gcp-support.iam.gserviceaccount.com"], "hp": false, "vertex_proj": "adk-samples-repo-gcp-support"}]
